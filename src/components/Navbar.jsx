@@ -3,7 +3,7 @@ import { NavLink } from "react-router-dom";
 const NAV = [
   { label: "Services & Resources", to: "/" },
   { label: "About MMDA", to: "/about" },
-  { label: "Careers" },
+  { label: "Careers", to: "/careers" },
   { label: "News & Media" },
   { label: "Employee Portal" },
 ];

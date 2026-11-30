@@ -163,8 +163,6 @@
 .mm .doc-t span{display:block;font-size:10.5px;color:#64748b;margin-top:2px}
 .mm .dl{width:22px;height:22px;border-radius:5px;background:#f1f5f9;color:#334155;display:flex;align-items:center;justify-content:center;flex:none}
 .mm .list{margin-top:14px}
-.mm .faq{background:#fff;border:1px solid #e2e8f0;border-radius:8px;height:39px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;font-size:11.5px;font-weight:600;color:#0f172a;margin-bottom:10px;width:100%;text-align:left}
-.mm .faq svg{color:#94a3b8}
 .mm .assist{margin-top:40px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:0 17px;height:76px;display:flex;align-items:center;gap:14px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
 .mm .assist-ic{width:40px;height:40px;border-radius:50%;background:#fff7e0;border:1px solid #fcd34d;color:#d97706;display:flex;align-items:center;justify-content:center;flex:none}
 .mm .assist-t{flex:1}
@@ -261,4 +259,32 @@ html,body,#root{margin:0;padding:0}
 
 @media (max-width:900px){
   .mm .grid2,.mm .grid3{grid-template-columns:1fr}
+}
+
+/* ---------- careers + shared accordion ---------- */
+.mm .faqi{background:#fff;border:1px solid #e2e8f0;border-radius:8px;margin-bottom:10px;overflow:hidden}
+.mm .faq-q{width:100%;min-height:39px;padding:0 14px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:11.5px;font-weight:600;color:#0f172a;background:none;text-align:left}
+.mm .faq-q svg{color:#94a3b8;flex:none}
+.mm .faq-a{padding:0 14px 14px;font-size:11.5px;line-height:1.6;color:#64748b}
+.mm .cols.skew{grid-template-columns:5fr 7fr}
+.mm .hero{background:#0b2545;border-radius:8px;padding:30px 28px;display:grid;grid-template-columns:1fr 215px;gap:28px;align-items:center;color:#fff}
+.mm .hero h2{font-size:22px;font-weight:800;margin:14px 0 10px;letter-spacing:-.01em}
+.mm .hero p{font-size:12px;line-height:1.6;color:#cbd5e1;max-width:520px}
+.mm .hero-aside{background:#12335d;border:1px solid #1e4272;border-radius:6px;padding:16px 16px 18px}
+.mm .hero-aside .k{font-size:10px;font-weight:700;letter-spacing:.06em;color:#fbbf24}
+.mm .hero-aside h3{font-size:15px;font-weight:700;margin:10px 0 8px}
+.mm .hero-aside p{font-size:11.5px;line-height:1.55;color:#cbd5e1}
+.mm .fbar{margin-top:14px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:10px;display:flex;align-items:center;gap:10px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.mm .fbar-in{flex:1;height:30px;background:#f1f5f9;border:0;border-radius:4px;padding:0 10px;font:inherit;font-size:11.5px;color:#0f172a;outline:0}
+.mm .fbar-sel{width:175px;height:30px;background:#fff;border:1px solid #e2e8f0;border-radius:4px;padding:0 8px;font:inherit;font-size:11.5px;color:#334155}
+.mm .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:stretch}
+.mm .scard{background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:14px 14px 16px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.mm .snum{display:inline-block;background:#fbbf24;color:#0b2545;font-size:9.5px;font-weight:800;padding:2px 6px;border-radius:3px;margin-bottom:14px}
+.mm .scard h3{font-size:13px;font-weight:700;color:#0b2545;margin-bottom:8px}
+.mm .scard p{font-size:11.5px;color:#64748b;line-height:1.55}
+
+@media (max-width:900px){
+  .mm .grid4,.mm .cols.skew,.mm .hero{grid-template-columns:1fr}
+  .mm .fbar{flex-wrap:wrap}
+  .mm .fbar-sel{width:100%}
 }
