@@ -4,7 +4,7 @@ const NAV = [
   { label: "Services & Resources", to: "/" },
   { label: "About MMDA", to: "/about" },
   { label: "Careers", to: "/careers" },
-  { label: "News & Media" },
+  { label: "News & Media", to: "/news" },
   { label: "Employee Portal" },
 ];
 

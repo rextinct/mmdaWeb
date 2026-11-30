@@ -5,7 +5,7 @@ import AboutIntro from "../components/AboutIntro";
 import VisionMission from "../components/VisionMission";
 import ServiceAreas from "../components/ServiceAreas";
 import OrgDocuments from "../components/OrgDocuments";
-import CtaBanner from "../components/CtaBanner";
+import CtaBand from "../components/CtaBand";
 import Button from "../components/Button";
 import { CRUMBS } from "../utils/aboutContent";
 
@@ -23,17 +23,12 @@ export default function About() {
       <VisionMission />
       <ServiceAreas />
       <OrgDocuments />
-      <section className="band-lt">
-        <div className="cw">
-          <CtaBanner
-            flush
-            title="Looking for a service rather than agency information?"
-            text="Return to the citizen service hub for forms, verification, and payment resources."
-          >
-            <Button to="/" icon={ArrowRight} size="lg">Services &amp; Resources</Button>
-          </CtaBanner>
-        </div>
-      </section>
+      <CtaBand
+        title="Looking for a service rather than agency information?"
+        text="Return to the citizen service hub for forms, verification, and payment resources."
+      >
+        <Button to="/" icon={ArrowRight} size="lg">Services &amp; Resources</Button>
+      </CtaBand>
     </>
   );
 }
