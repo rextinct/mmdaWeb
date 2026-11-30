@@ -1,3 +1,4 @@
+import StatusStrip from "../components/StatusStrip";
 import ServiceTabs from "../components/ServiceTabs";
 import TrafficSensors from "../components/TrafficSensors";
 import SettlementHub from "../components/SettlementHub";
@@ -7,6 +8,7 @@ import ArchiveFaq from "../components/ArchiveFaq";
 export default function Home() {
   return (
     <>
+      <StatusStrip variant="live" />
       <main className="wrap">
         <ServiceTabs />
         <TrafficSensors />

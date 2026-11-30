@@ -170,7 +170,8 @@
 .mm .assist-t{flex:1}
 .mm .assist-t b{display:block;font-size:13px;font-weight:700;color:#0b2545}
 .mm .assist-t span{display:block;font-size:11.5px;color:#64748b;margin-top:2px}
-.mm .call{height:34px;padding:0 16px;background:#fbbf24;color:#0b2545;font-weight:700;font-size:11.5px;border-radius:6px;display:flex;align-items:center;gap:8px;flex:none}
+.mm .btn{height:34px;padding:0 16px;background:#fbbf24;color:#0b2545;font-weight:700;font-size:11.5px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;gap:8px;flex:none;text-decoration:none}
+.mm .btn.lg{height:36px;padding:0 18px;font-size:12px}
 
 /* dispatch + footer */
 .mm .dispatch{background:#5c0a0a;border-top:1px solid #7f1d1d;border-bottom:1px solid #3b0a0a;height:38px}
@@ -215,3 +216,49 @@
 
 /* page reset */
 html,body,#root{margin:0;padding:0}
+
+/* container side padding (keeps content off the screen edge below ~1016px) */
+.mm .cw,.mm .wrap{max-width:1016px;padding-left:16px;padding-right:16px}
+
+/* ---------- shared inner-page pieces (About, future pages) ---------- */
+.mm .preview{background:#fbbf24;color:#0b2545;font-weight:700;font-size:10px;padding:3px 8px;border-radius:4px;letter-spacing:.03em}
+.mm .phead{padding:26px 0 0}
+.mm .crumbs{display:flex;gap:8px;font-size:10.5px;color:#475569;margin-bottom:14px}
+.mm .crumbs a{color:#64748b;text-decoration:none}
+.mm .crumbs em{font-style:normal;margin-left:8px;color:#94a3b8}
+.mm .phead .lead{max-width:600px;margin-bottom:0}
+.mm .pad{padding:24px}
+.mm .intro h2{font-size:19px;font-weight:800;color:#0b2545;margin:14px 0 12px;letter-spacing:-.01em}
+.mm .intro p{font-size:12px;color:#64748b;line-height:1.6;margin-bottom:12px}
+.mm .intro .btn{margin-top:6px}
+.mm .sidenav{background:#0b2545;border-radius:10px;padding:20px 16px 8px;color:#fff}
+.mm .sidenav h4{font-size:11px;font-weight:700;letter-spacing:.06em;color:#fbbf24;margin-bottom:6px}
+.mm .sidenav a{display:flex;justify-content:space-between;align-items:center;padding:13px 0 11px;border-bottom:1px solid #1e4272;font-size:11.5px;color:#e2e8f0;text-decoration:none}
+.mm .sidenav a:last-child{border-bottom:0}
+.mm .sidenav a svg{color:#fbbf24}
+.mm .pg{padding:30px 0 6px}
+.mm .pg.alt{background:#f1f5f9;border-top:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;padding:36px 0 40px;margin-top:24px}
+.mm .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.mm .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.mm .mt{margin-top:18px}
+.mm .icard{background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:18px 17px 18px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.mm .icard .doc-ic{margin-bottom:14px}
+.mm .eyebrow{font-size:9.5px;font-weight:700;letter-spacing:.04em;color:#64748b;text-transform:uppercase;margin-bottom:8px}
+.mm .icard h3{font-size:14px;font-weight:700;color:#0b2545;margin-bottom:8px}
+.mm .icard p{font-size:12px;color:#64748b;line-height:1.6}
+.mm .icard .more{display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:11px;font-weight:700;color:#0b2545;text-decoration:none}
+.mm .orgcard h3{font-size:15px;font-weight:700;color:#0b2545;margin:14px 0 8px}
+.mm .rowitem{display:flex;justify-content:space-between;align-items:center;padding:13px 0 11px;border-bottom:1px solid #e2e8f0;font-size:12px}
+.mm .rowitem b{font-weight:600;color:#0f172a}
+.mm .rowitem span{font-size:11px;color:#94a3b8}
+.mm .fine-print{font-size:10.5px;color:#64748b;line-height:1.55;margin-top:14px}
+.mm .list.flush{margin-top:0}
+.mm .doc.plain{height:50px;margin-bottom:10px}
+.mm .doc.plain .doc-ic,.mm .doc.plain .dl{background:none;width:20px;height:20px}
+.mm .assist.flush{margin-top:0}
+.mm .band-lt{background:#fafbfc;padding:26px 0 28px}
+.mm .band-lt .assist{height:66px}
+
+@media (max-width:900px){
+  .mm .grid2,.mm .grid3{grid-template-columns:1fr}
+}

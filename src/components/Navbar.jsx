@@ -1,15 +1,25 @@
+import { NavLink } from "react-router-dom";
 
-
-const NAV = ["Services & Resources", "About MMDA", "Careers", "News & Media", "Employee Portal"];
+const NAV = [
+  { label: "Services & Resources", to: "/" },
+  { label: "About MMDA", to: "/about" },
+  { label: "Careers" },
+  { label: "News & Media" },
+  { label: "Employee Portal" },
+];
 
 export default function Navbar() {
   return (
     <nav className="nav">
-      {NAV.map((n, i) => (
-        <a key={n} href="#" className={i === 0 ? "on" : ""} onClick={(e) => e.preventDefault()}>
-          {n}
-        </a>
-      ))}
+      {NAV.map(({ label, to }) =>
+        to ? (
+          <NavLink key={label} to={to} end className={({ isActive }) => (isActive ? "on" : "")}>
+            {label}
+          </NavLink>
+        ) : (
+          <a key={label} href="#" onClick={(e) => e.preventDefault()}>{label}</a>
+        )
+      )}
     </nav>
   );
 }

@@ -1,6 +1,16 @@
-
-
-export default function StatusStrip() {
+/* variant="live"    → green SYSTEM LIVE strip (home)
+   variant="preview" → yellow DESIGN PREVIEW strip (draft pages) */
+export default function StatusStrip({ variant = "live" }) {
+  if (variant === "preview") {
+    return (
+      <div className="strip">
+        <div className="strip-l">
+          <span className="preview">DESIGN PREVIEW</span>
+          <span>Draft / example destination content • For review before publication</span>
+        </div>
+      </div>
+    );
+  }
   return (
     <div className="strip">
       <div className="strip-l">

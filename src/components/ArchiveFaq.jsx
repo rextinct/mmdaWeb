@@ -1,4 +1,8 @@
-import { Phone, Download, ChevronDown, Headphones, FileText, Split, Truck, BookOpen } from "lucide-react";
+import { Phone, ChevronDown, Headphones, FileText, Split, Truck, BookOpen } from "lucide-react";
+import SectionHeading from "./SectionHeading";
+import DocItem from "./DocItem";
+import CtaBanner from "./CtaBanner";
+import Button from "./Button";
 
 const FORMS = [
   { Icon: FileText, t: "Excavation & Road Cut Permit", d: "DPWH-MMDA Joint Form 2024 • PDF (2.4 MB)" },
@@ -20,24 +24,23 @@ export default function ArchiveFaq() {
       <div className="cw">
         <div className="cols">
           <div>
-            <span className="tag">CITIZEN ARCHIVE</span>
-            <h2 className="sh" style={{ marginTop: 8 }}>Forms &amp; Clearances</h2>
-            <p className="sub">Official printable forms for road excavations, routing, and towing claims.</p>
+            <SectionHeading
+              tag="CITIZEN ARCHIVE"
+              title="Forms & Clearances"
+              sub="Official printable forms for road excavations, routing, and towing claims."
+            />
             <div className="list">
-              {FORMS.map(({ Icon, t, d }) => (
-                <div className="doc" key={t}>
-                  <div className="doc-ic"><Icon size={16} /></div>
-                  <div className="doc-t"><b>{t}</b><span>{d}</span></div>
-                  <button className="dl" aria-label={`Download ${t}`}><Download size={13} /></button>
-                </div>
-              ))}
+              {FORMS.map(({ Icon, t, d }) => <DocItem key={t} icon={Icon} title={t} desc={d} />)}
             </div>
           </div>
 
           <div>
-            <span className="tag y">CITIZEN ADVISORY</span>
-            <h2 className="sh" style={{ marginTop: 8 }}>Frequently Asked Questions</h2>
-            <p className="sub">Official answers regarding traffic violations, towing protocols, and vehicle exemptions.</p>
+            <SectionHeading
+              yellow
+              tag="CITIZEN ADVISORY"
+              title="Frequently Asked Questions"
+              sub="Official answers regarding traffic violations, towing protocols, and vehicle exemptions."
+            />
             <div className="list">
               {FAQS.map((q) => (
                 <button className="faq" key={q}>
@@ -49,14 +52,13 @@ export default function ArchiveFaq() {
           </div>
         </div>
 
-        <div className="assist">
-          <div className="assist-ic"><Headphones size={18} /></div>
-          <div className="assist-t">
-            <b>Need Live Assistance with a Road Concern?</b>
-            <span>Metro Manila 24/7 Crisis &amp; Incident Dispatchers are on standby for emergency response, flood telemetry, and stranded motorist relief.</span>
-          </div>
-          <button className="call"><Phone size={13} /> Call 136 Now</button>
-        </div>
+        <CtaBanner
+          icon={Headphones}
+          title="Need Live Assistance with a Road Concern?"
+          text="Metro Manila 24/7 Crisis & Incident Dispatchers are on standby for emergency response, flood telemetry, and stranded motorist relief."
+        >
+          <Button icon={Phone} iconFirst>Call 136 Now</Button>
+        </CtaBanner>
       </div>
     </section>
   );
