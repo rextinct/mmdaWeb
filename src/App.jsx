@@ -4,6 +4,7 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Careers from "./pages/Careers";
 import News from "./pages/News";
+import Employee from "./pages/Employee";
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
         <Route path="about" element={<About />} />
         <Route path="careers" element={<Careers />} />
         <Route path="news" element={<News />} />
+        <Route path="employee" element={<Employee />} />
       </Route>
     </Routes>
   );

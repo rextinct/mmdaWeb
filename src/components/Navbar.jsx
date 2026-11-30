@@ -5,7 +5,7 @@ const NAV = [
   { label: "About MMDA", to: "/about" },
   { label: "Careers", to: "/careers" },
   { label: "News & Media", to: "/news" },
-  { label: "Employee Portal" },
+  { label: "Employee Portal", to: "/employee" },
 ];
 
 export default function Navbar() {

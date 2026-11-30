@@ -320,3 +320,30 @@ html,body,#root{margin:0;padding:0}
   .mm .pills{flex-direction:column;align-items:stretch}
   .mm .psearch{width:100%}
 }
+
+/* ---------- employee portal ---------- */
+.mm .btn.block{width:100%;height:40px}
+.mm .info.alt{background:#f1f5f9;border-top:1px solid #e2e8f0;padding-top:34px}
+.mm .portal{background:#0b2545;border-radius:8px;padding:28px 24px 22px;color:#fff}
+.mm .portal h2{font-size:24px;font-weight:800;line-height:1.2;letter-spacing:-.01em;margin:24px 0 16px;white-space:pre-line}
+.mm .portal>p{font-size:12px;line-height:1.6;color:#cbd5e1;max-width:430px}
+.mm .ptiles{display:flex;flex-direction:column;gap:10px;margin-top:22px}
+.mm .ptile{display:flex;align-items:center;gap:12px;background:#12335d;border:1px solid #1e4272;border-radius:6px;padding:12px 14px}
+.mm .ptile svg{color:#fbbf24;flex:none}
+.mm .ptile b{display:block;font-size:12px;font-weight:700}
+.mm .ptile span{display:block;font-size:11px;color:#94a3b8;margin-top:3px}
+.mm .portal .pnote{font-size:10.5px;color:#cbd5e1;margin-top:18px}
+.mm .signin{background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:22px 20px 20px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.mm .si-h{display:flex;align-items:center;gap:8px;font-size:17px;font-weight:800;color:#0b2545;margin-bottom:14px}
+.mm .si-h svg{color:#64748b}
+.mm .si-note{font-size:11.5px;color:#64748b;line-height:1.5;margin:12px 0 4px}
+.mm .si-l{display:block;font-size:11.5px;font-weight:700;color:#0f172a;margin:14px 0 8px}
+.mm .si-in{width:100%;height:40px;border:1px solid #cbd5e1;border-radius:6px;padding:0 12px;font:inherit;font-size:12px;color:#0f172a;background:#fff;outline:0}
+.mm .si-in:focus{border-color:#0b2545}
+.mm .si-pw{position:relative}
+.mm .si-pw .si-in{padding-right:38px}
+.mm .si-pw button{position:absolute;right:10px;top:50%;transform:translateY(-50%);background:none;color:#475569;display:flex}
+.mm .si-row{display:flex;justify-content:space-between;align-items:center;margin:14px 0;font-size:11px;color:#64748b}
+.mm .si-row label{display:flex;align-items:center;gap:6px}
+.mm .si-row a{font-weight:700;color:#0f172a;text-decoration:none}
+.mm .si-foot{font-size:11px;color:#64748b;line-height:1.55;margin-top:16px}
