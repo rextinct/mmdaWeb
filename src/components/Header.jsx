@@ -1,4 +1,5 @@
-import { Landmark, Settings, Search, ShieldAlert, User } from "lucide-react";
+import { Landmark, Settings, ShieldAlert, User } from "lucide-react";
+import SiteSearch from "./SiteSearch";
 
 export default function Header() {
   return (
@@ -13,10 +14,7 @@ export default function Header() {
         </div>
       </div>
       <div className="hdr-r">
-        <label className="srch">
-          <Search size={14} />
-          <input placeholder="Search traffic advisory, tickets..." />
-        </label>
+        <SiteSearch />
         <button className="huli"><ShieldAlert size={16} /> May Huli Ba?</button>
         <div className="avatar"><User size={16} /></div>
       </div>

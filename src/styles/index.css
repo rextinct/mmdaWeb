@@ -347,3 +347,81 @@ html,body,#root{margin:0;padding:0}
 .mm .si-row label{display:flex;align-items:center;gap:6px}
 .mm .si-row a{font-weight:700;color:#0f172a;text-decoration:none}
 .mm .si-foot{font-size:11px;color:#64748b;line-height:1.55;margin-top:16px}
+
+/* ---------- functions: search, notices, links, empty states ---------- */
+.mm a.hotline,.mm a.huli,.mm a.avatar,.mm a.report,.mm a.proceed,.mm a.act,.mm a.b{text-decoration:none}
+.mm .strip-r a.b{color:#7dd3fc}
+.mm .foot span{color:#94a3b8}
+.mm .srch-wrap{position:relative}
+.mm .srch-menu{position:absolute;top:38px;right:0;width:300px;background:#fff;border:1px solid #e2e8f0;border-radius:8px;box-shadow:0 8px 24px rgba(15,23,42,.18);z-index:50;padding:4px;list-style:none}
+.mm .srch-menu button{width:100%;text-align:left;background:none;padding:8px 10px;border-radius:6px;display:block}
+.mm .srch-menu button.on{background:#f1f5f9}
+.mm .srch-menu b{display:block;font-size:12px;font-weight:600;color:#0f172a}
+.mm .srch-menu span{display:block;font-size:10.5px;color:#64748b;margin-top:1px}
+.mm .srch-menu .none{padding:10px;font-size:11.5px;color:#64748b}
+.mm .notice{margin-top:12px;padding:9px 12px;border-radius:6px;font-size:11.5px;line-height:1.5;border:1px solid}
+.mm .notice.info{background:#eff6ff;border-color:#bfdbfe;color:#1e3a8a}
+.mm .notice.ok{background:#ecfdf5;border-color:#a7f3d0;color:#065f46}
+.mm .notice.warn{background:#fffbeb;border-color:#fde68a;color:#92400e}
+.mm .notice.error{background:#fef2f2;border-color:#fecaca;color:#991b1b}
+.mm .proceed[aria-disabled="true"]{opacity:.6;cursor:not-allowed}
+.mm .tr-empty,.mm .empty{padding:22px 10px;text-align:center;font-size:12px;color:#64748b}
+.mm .tr-empty{border-top:1px solid #eef2f6}
+.mm .empty{grid-column:1/-1}
+.mm .top-r button.lang-on{color:#fbbf24}
+
+/* ---------- about: charter content ---------- */
+.mm .faq-t{display:flex;align-items:center;gap:10px}
+.mm .faq-t svg{color:#64748b;flex:none}
+.mm .pledge{background:#0b2545;color:#fff;border-radius:8px;padding:24px 22px}
+.mm .pledge .plead{font-size:12px;line-height:1.6;color:#cbd5e1;margin:14px 0 16px}
+.mm .pledge ol{list-style:none;display:flex;flex-direction:column;gap:12px}
+.mm .pledge li{display:flex;gap:12px;font-size:12px;line-height:1.55;color:#e2e8f0}
+.mm .pnum{flex:none;width:20px;height:20px;border-radius:50%;background:#fbbf24;color:#0b2545;font-size:10.5px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.mm .pledge a{color:#7dd3fc}
+.mm .pledge .pclose{margin-top:18px;padding-top:14px;border-top:1px solid #1e4272;font-size:13px;font-weight:700;color:#fbbf24}
+
+/* ---------- showcase carousel (service areas, projects) ---------- */
+.mm .sc{display:grid;grid-template-columns:5fr 7fr;background:#fff;border:1px solid #e2e8f0;border-radius:8px;overflow:hidden;min-height:340px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.mm .sc-img{position:relative;margin:0;background:#e2e8f0;min-height:260px}
+.mm .sc-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.mm .sc-img figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 14px 10px;font-size:10.5px;line-height:1.4;color:#fff;background:linear-gradient(transparent,rgba(7,24,46,.88))}
+.mm .sc-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:12px;text-align:center;color:#64748b;font-family:'JetBrains Mono',monospace;font-size:10.5px}
+.mm .sc-main{display:flex;flex-direction:column;padding:22px 24px 16px}
+.mm .sc-body{animation:scfade .25s ease}
+@keyframes scfade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.mm .sc-eyebrow{font-size:10px;font-weight:700;letter-spacing:.06em;color:#64748b;text-transform:uppercase}
+.mm .sc h3{font-size:19px;font-weight:800;color:#0b2545;line-height:1.3;letter-spacing:-.01em;margin:8px 0 12px}
+.mm .sc-text{font-size:12px;line-height:1.65;color:#475569}
+.mm .sc-text p+p{margin-top:10px}
+.mm .sc-text.clamp{max-height:9.9em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 65%,transparent);mask-image:linear-gradient(#000 65%,transparent)}
+.mm .sc-more{background:none;padding:0;margin-top:8px;font-size:11.5px;font-weight:700;color:#0b2545;text-decoration:underline}
+.mm .sc-link{display:inline-flex;align-items:center;gap:4px;margin:10px 0 0 16px;font-size:11.5px;font-weight:700;color:#0b2545}
+.mm .sc-nav{margin-top:auto;padding-top:18px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.mm .sc-dots{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.mm .sc-dots button{width:7px;height:7px;border-radius:50%;background:#cbd5e1;padding:0;transition:all .2s}
+.mm .sc-dots button.on{width:18px;border-radius:4px;background:#fbbf24}
+.mm .sc-arrows{display:flex;gap:8px}
+.mm .sc-arrows button{width:32px;height:32px;border-radius:50%;background:#fbbf24;color:#0b2545;display:flex;align-items:center;justify-content:center}
+.mm .sc-arrows button:hover{background:#f59e0b}
+
+@media (max-width:900px){
+  .mm .sc{grid-template-columns:1fr}
+  .mm .sc-img{min-height:200px}
+}
+
+/* ---------- vision | mission panel ---------- */
+.mm .vm{position:relative;display:grid;grid-template-columns:1fr 1fr;background:#fff;border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.mm .vm::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:#fbbf24}
+.mm .vm-item{padding:30px 30px 28px}
+.mm .vm-item+.vm-item{border-left:1px solid #e2e8f0}
+.mm .vm-head{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.mm .vm-ic{width:36px;height:36px;border-radius:50%;background:#fff7e0;border:1px solid #fcd34d;color:#b45309;display:flex;align-items:center;justify-content:center;flex:none}
+.mm .vm-label{font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#475569}
+.mm .vm-lead{font-size:17px;font-weight:800;line-height:1.4;letter-spacing:-.01em;color:#0b2545;margin-bottom:12px}
+.mm .vm-text{font-size:12.5px;line-height:1.7;color:#64748b}
+
+@media (max-width:900px){
+  .mm .vm{grid-template-columns:1fr}
+  .mm .vm-item+.vm-item{border-left:0;border-top:1px solid #e2e8f0}
+}

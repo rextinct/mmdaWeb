@@ -3,13 +3,17 @@ import StatusStrip from "../components/StatusStrip";
 import PageHeader from "../components/PageHeader";
 import AboutIntro from "../components/AboutIntro";
 import VisionMission from "../components/VisionMission";
+import FrontlineOffices from "../components/FrontlineOffices";
 import ServiceAreas from "../components/ServiceAreas";
+import ProjectsShowcase from "../components/ProjectsShowcase";
 import OrgDocuments from "../components/OrgDocuments";
 import CtaBand from "../components/CtaBand";
 import Button from "../components/Button";
 import { CRUMBS } from "../utils/aboutContent";
+import usePageTitle from "../hooks/usePageTitle";
 
 export default function About() {
+  usePageTitle("About MMDA");
   return (
     <>
       <StatusStrip variant="preview" />
@@ -17,11 +21,13 @@ export default function About() {
         crumbs={CRUMBS}
         tag="AGENCY PROFILE"
         title="About MMDA"
-        lead="Get to know the agency behind the citizen portal. Explore the proposed agency overview, service areas, organization, and public information resources."
+        lead="Get to know the agency behind the citizen portal: its policy, vision and mission, frontline offices, and its pledge to the public."
       />
       <AboutIntro />
       <VisionMission />
+      <FrontlineOffices />
       <ServiceAreas />
+      <ProjectsShowcase />
       <OrgDocuments />
       <CtaBand
         title="Looking for a service rather than agency information?"

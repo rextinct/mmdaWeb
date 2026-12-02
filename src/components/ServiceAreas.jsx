@@ -1,5 +1,5 @@
 import SectionHeading from "./SectionHeading";
-import InfoCard from "./InfoCard";
+import ShowcaseCarousel from "./ShowcaseCarousel";
 import { SERVICE_AREAS } from "../utils/aboutContent";
 
 export default function ServiceAreas() {
@@ -9,10 +9,10 @@ export default function ServiceAreas() {
         <SectionHeading
           tag="SERVICE DIRECTORY"
           title="Explore our service areas"
-          sub="Proposed groupings based on the services shown in the citizen portal. Descriptions below are example navigation copy."
+          sub="The metro-wide services MMDA plans, coordinates, and delivers. Use the arrows to browse all seven."
         />
-        <div className="grid3 mt">
-          {SERVICE_AREAS.map((s) => <InfoCard key={s.title} {...s} />)}
+        <div className="mt">
+          <ShowcaseCarousel kind="Service" items={SERVICE_AREAS} />
         </div>
       </div>
     </section>
