@@ -1,23 +1,33 @@
-import { Phone, Headphones, FileText, Split, Truck, BookOpen } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import { Phone, Headphones } from "lucide-react";
 import DocsFaqSection from "./DocsFaqSection";
 import CtaBanner from "./CtaBanner";
 import Button from "./Button";
-
-const FORMS = [
-  { icon: FileText, title: "Excavation & Road Cut Permit", desc: "DPWH-MMDA Joint Form 2024 • PDF (2.4 MB)" },
-  { icon: Split, title: "Special Traffic Clearance", desc: "Motorcades, Fun Runs, Film Shoots • PDF (1.1 MB)" },
-  { icon: Truck, title: "Towing & Impounding Guidelines", desc: "Official Tumana Impound Retrieval • PDF (850 KB)" },
-  { icon: BookOpen, title: "MMDA Citizen’s Charter (2024)", desc: "Standard service timelines & fees • PDF (4.8 MB)" },
-];
-
-const FAQS = [
-  { q: "How do I contest an unfair traffic ticket issued by an MMDA officer?" },
-  { q: "What should I do if my vehicle has been towed by MMDA?" },
-  { q: "Are hybrid and electric vehicles exempt from Metro Manila number coding?" },
-  { q: "How long does an online Landbank Link.BizPortal payment take to reflect?" },
-];
+import { FORMS, FAQS } from "../utils/servicesContent";
+import { useToast } from "../context/ToastContext";
+import useDial136 from "../hooks/useDial136";
 
 export default function ArchiveFaq() {
+  const toast = useToast();
+  const dial = useDial136();
+  const [status, setStatus] = useState({}); // title → "busy" | "done"
+  const timers = useRef([]);
+
+  useEffect(() => () => timers.current.forEach(clearTimeout), []);
+
+  // Simulated download: spinner → check mark → toast. No file is actually served in the design preview.
+  const download = (form) => {
+    if (status[form.title] === "busy") return;
+    setStatus((s) => ({ ...s, [form.title]: "busy" }));
+    timers.current.push(
+      window.setTimeout(() => {
+        setStatus((s) => ({ ...s, [form.title]: "done" }));
+        toast(`${form.title} — ${form.desc.split("•")[1]?.trim() ?? "PDF"}. Sample download; no file is attached in this preview.`, { title: "Download complete" });
+        timers.current.push(window.setTimeout(() => setStatus((s) => ({ ...s, [form.title]: undefined })), 2000));
+      }, 900)
+    );
+  };
+
   return (
     <DocsFaqSection
       id="faq"
@@ -25,7 +35,7 @@ export default function ArchiveFaq() {
         tag: "CITIZEN ARCHIVE",
         title: "Forms & Clearances",
         sub: "Official printable forms for road excavations, routing, and towing claims.",
-        items: FORMS,
+        items: FORMS.map((f) => ({ ...f, onOpen: () => download(f), state: status[f.title] })),
       }}
       faq={{
         yellow: true,
@@ -40,7 +50,7 @@ export default function ArchiveFaq() {
         title="Need Live Assistance with a Road Concern?"
         text="Metro Manila 24/7 Crisis & Incident Dispatchers are on standby for emergency response, flood telemetry, and stranded motorist relief."
       >
-        <Button icon={Phone} iconFirst>Call 136 Now</Button>
+        <Button icon={Phone} iconFirst onClick={dial}>Call 136 Now</Button>
       </CtaBanner>
     </DocsFaqSection>
   );

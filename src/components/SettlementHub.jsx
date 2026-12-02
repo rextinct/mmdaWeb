@@ -1,6 +1,7 @@
+import { useState } from "react";
 import { Banknote, ExternalLink, AlertCircle } from "lucide-react";
-
-const WALLETS = ["GCash", "Maya", "Landbank BancNet", "UnionBank", "BPI & BDO Online"];
+import PaymentModal from "./PaymentModal";
+import { WALLETS } from "../utils/servicesContent";
 
 const STEPS = [
   { t: "Locate Ticket Number", d: "Have your physical citation ticket (OVR/UOVR) or NCAP Citation Notice (10-digit tracking) on hand." },
@@ -10,6 +11,7 @@ const STEPS = [
 ];
 
 export default function SettlementHub() {
+  const [open, setOpen] = useState(false);
   return (
     <section className="band" id="settlement">
       <div className="cw">
@@ -37,7 +39,7 @@ export default function SettlementHub() {
                 {WALLETS.map((w) => <span className="chip" key={w}>{w}</span>)}
               </div>
             </div>
-            <button className="proceed">Proceed to Landbank Link.BizPortal <ExternalLink size={14} /></button>
+            <button className="proceed" onClick={() => setOpen(true)}>Proceed to Landbank Link.BizPortal <ExternalLink size={14} /></button>
           </div>
 
           <div>
@@ -57,6 +59,7 @@ export default function SettlementHub() {
           </div>
         </div>
       </div>
+      <PaymentModal open={open} onClose={() => setOpen(false)} />
     </section>
   );
 }

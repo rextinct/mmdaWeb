@@ -1,4 +1,6 @@
+import { useState } from "react";
 import { PhoneCall } from "lucide-react";
+import IncidentModal from "./IncidentModal";
 import TrafficChart from "./TrafficChart";
 import CameraFeed from "./CameraFeed";
 
@@ -9,12 +11,12 @@ const CORRIDORS = [
 ];
 
 export default function TrafficSensors() {
+  const [reporting, setReporting] = useState(false);
   return (
     <aside className="side">
       <div className="sensors">
         <div className="s-top">
           <span className="t">METRO COMMAND SENSORS</span>
-          <span className="b mono">LIVE FEEDS</span>
         </div>
         <h3>Metro Traffic Flow Index</h3>
         <p className="d">Throughput metrics from 1,420 arterial surveillance nodes.</p>
@@ -39,16 +41,16 @@ export default function TrafficSensors() {
           ))}
         </div>
 
-        <button className="report"><PhoneCall size={13} /> Report Incident (Dial 136)</button>
+        <button className="report" onClick={() => setReporting(true)}><PhoneCall size={13} /> Report Incident (Dial 136)</button>
       </div>
 
       <div className="cam">
         <CameraFeed />
         <div className="cam-f">
           <span>EDSA - Ortigas Flyover Node</span>
-          <span className="lv"><i /> LIVE FEED</span>
         </div>
       </div>
+      <IncidentModal open={reporting} onClose={() => setReporting(false)} />
     </aside>
   );
 }
