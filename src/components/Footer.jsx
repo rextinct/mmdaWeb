@@ -43,6 +43,14 @@ export default function Footer() {
           </div>
         </div>
       </div>
+      <div className="cw foot-bottom">
+        <span>© {new Date().getFullYear()} Metropolitan Manila Development Authority (MMDA). All rights reserved.</span>
+        <nav aria-label="Legal">
+          {["Privacy Policy", "Terms of Use", "Citizen’s Charter", "Feedback & Redress"].map((l) => (
+            <a key={l} href="#" onClick={(e) => e.preventDefault()}>{l}</a>
+          ))}
+        </nav>
+      </div>
     </footer>
   );
 }

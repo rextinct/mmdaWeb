@@ -8,7 +8,7 @@ import ArchiveFaq from "../components/ArchiveFaq";
 export default function Home() {
   return (
     <>
-      <StatusStrip variant="live" />
+      <StatusStrip variant="preview" />
       <main className="wrap">
         <ServiceTabs />
         <TrafficSensors />
