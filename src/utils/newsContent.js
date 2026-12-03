@@ -13,19 +13,19 @@ export const FEATURE = {
     title: "Public information. Clearer connections.",
     caption: "Editable editorial cover • Example only",
   },
-  tag: "FEATURED • DRAFT ARTICLE",
-  meta: ["Sample feature", "Publication date to be added"],
-  title: "A guide to finding citizen services on the portal",
-  text: "Example story summary: introduce readers to service verification, forms, and public resources. Replace this draft with an approved article and verified details before publishing.",
+  tag: "FEATURED • ARTICLE",
+  meta: ["Feature", "Dec. 2026"],
+  title: "MMDA Strengthens Traffic Management Initiatives Across Metro Manila",
+  text: "The Metropolitan Manila Development Authority continues to strengthen traffic management operations across Metro Manila through improved road monitoring, coordinated traffic enforcement, and public awareness initiatives.",
   cta: { label: "Preview example article", to: "/news" },
 };
 
 export const ARTICLES = [
   {
     icon: Megaphone,
-    eyebrow: "Draft advisory • Date pending",
-    title: "Service advisory headline",
-    text: "Example summary for a future service advisory. Add the verified scope, effectivity period, and official source when available.",
+    eyebrow: "Advisory • Dec 5, 2026",
+    title: "Temporary Road Closure Along Selected Metro Manila Roads",
+    text: "Motorists are advised to expect temporary road closures along selected routes due to scheduled road maintenance and infrastructure improvement activities.",
     link: { label: "Preview advisory", to: "/news" },
   },
   {
