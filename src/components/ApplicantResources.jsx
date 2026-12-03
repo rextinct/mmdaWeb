@@ -1,7 +1,9 @@
 import DocsFaqSection from "./DocsFaqSection";
+import useFileDownload from "../hooks/useFileDownload";
 import { APPLICANT_DOCS, APPLICANT_FAQS } from "../utils/careersContent";
 
 export default function ApplicantResources() {
+  const { status, download } = useFileDownload();
   return (
     <DocsFaqSection
       id="resources"
@@ -10,7 +12,7 @@ export default function ApplicantResources() {
         tag: "APPLICANT RESOURCES",
         title: "Forms & guidance",
         sub: "Draft entries; approved documents will be linked here.",
-        items: APPLICANT_DOCS,
+        items: APPLICANT_DOCS.map((d) => ({ ...d, onOpen: () => download(d), state: status[d.title] })),
         boxed: false,
       }}
       faq={{
