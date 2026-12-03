@@ -1,5 +1,6 @@
-import { Landmark, Settings, ShieldAlert, User } from "lucide-react";
+import { Landmark, Settings, ShieldAlert } from "lucide-react";
 import SiteSearch from "./SiteSearch";
+import ProfileMenu from "./ProfileMenu";
 
 export default function Header() {
   return (
@@ -16,7 +17,7 @@ export default function Header() {
       <div className="hdr-r">
         <SiteSearch />
         <button className="huli"><ShieldAlert size={16} /> May Huli Ba?</button>
-        <div className="avatar"><User size={16} /></div>
+        <ProfileMenu />
       </div>
     </header>
   );
