@@ -19,15 +19,15 @@ export const PORTAL = {
 
 export const SIGN_IN = {
   title: "Employee sign in",
-  tag: "STATIC MOCKUP • NOT CONNECTED",
-  note: "Example fields only. Do not enter real credentials. Authentication and account recovery are not enabled.",
+  tag: "PROTOTYPE • SAMPLE DATA",
+  note: "Demo sign-in with sample accounts. Do not enter real credentials.",
   idLabel: "Employee ID or agency email",
   idPlaceholder: "Enter your employee account",
   pwLabel: "Password",
   pwPlaceholder: "Enter your password",
   remember: "Remember account",
   forgot: "Forgot password?",
-  submit: "Sign in — preview only",
+  submit: "Sign in",
   foot: "Need account access? Approved IT / HR support instructions will appear here. No new contact details are provided in this draft.",
 };
 
