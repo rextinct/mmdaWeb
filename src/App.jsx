@@ -15,6 +15,8 @@ import Leave from "./pages/employee/Leave";
 import Directory from "./pages/employee/Directory";
 import Support from "./pages/employee/Support";
 import Profile from "./pages/employee/Profile";
+import NewsArticle from "./pages/NewsArticle";
+import NewsArchive from "./pages/NewsArchive";
 
 export default function App() {
   return (
@@ -25,6 +27,8 @@ export default function App() {
           <Route path="about" element={<About />} />
           <Route path="careers" element={<Careers />} />
           <Route path="news" element={<News />} />
+          <Route path="news/archive" element={<NewsArchive />} />
+          <Route path="news/:slug" element={<NewsArticle />} />     
           <Route path="employee" element={<Employee />} />
 
           {/* Signed-in employee area: everything under /employee/portal requires login */}
