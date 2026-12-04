@@ -12,7 +12,8 @@ export const SECTION_LINKS = [
   { label: "Performance pledge", href: "#pledge" },
   { label: "Service areas", href: "#services" },
   { label: "Projects", href: "#projects" },
-  { label: "Organization & documents", href: "#organization" },
+  { label: "MM Council & agencies", href: "#organization" },
+  { label: "Public documents", href: "#documents" },
 ];
 
 export const INTRO = {
@@ -177,7 +178,6 @@ export const PROJECTS = [
   },
 ];
 
-export const ORG_ROWS = ["Agency leadership", "Offices & service units", "Organizational chart"];
 
 export const ORG_DOCS = [
   { icon: FileText, title: "Agency profile & mandate", desc: "Draft document entry • Official source to be added" },

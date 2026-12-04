@@ -12,7 +12,7 @@ export const SEARCH_INDEX = [
   { title: "Performance pledge", page: "About MMDA", to: "/about#pledge", keywords: "citizen charter commitment service standards hotline 136 pledge" },
   { title: "Service areas", page: "About MMDA", to: "/about#services", keywords: "development planning transport traffic solid waste flood sewerage urban renewal zoning shelter health sanitation pollution public safety services" },
   { title: "Projects", page: "About MMDA", to: "/about#projects", keywords: "intelligent transportation jica clean metro manila flood management sesame street mrt 7 pahayagan ng bayan escp" },
-  { title: "Organization & leadership", page: "About MMDA", to: "/about#organization", keywords: "leadership offices organizational chart" },
+  { title: "MM Council & link agencies", page: "About MMDA", to: "/about#organization", keywords: "council mayors congressmen representatives members leadership link agencies lgu local government units national agencies" },
   { title: "Public documents", page: "About MMDA", to: "/about#documents", keywords: "mandate charter documents foi" },
   { title: "Browse opportunities", page: "Careers", to: "/careers#opportunities", keywords: "jobs roles vacancies recruitment hiring" },
   { title: "Prepare your application", page: "Careers", to: "/careers#guide", keywords: "apply application steps requirements" },

@@ -4,7 +4,7 @@ import { X } from "lucide-react";
 
 /* Accessible dialog: Esc / backdrop click closes, focus is moved inside and restored, page scroll is locked.
    Rendered through a portal into <body>, so the `.mm` wrapper is re-applied for scoped styles. */
-export default function Modal({ open, onClose, title, subtitle, icon: Icon, footer, wide = false, children }) {
+export default function Modal({ open, onClose, title, subtitle, icon: Icon, footer, wide = false, xl = false, children }) {
   const panel = useRef(null);
   const titleId = useId();
 
@@ -41,7 +41,7 @@ export default function Modal({ open, onClose, title, subtitle, icon: Icon, foot
     <div className="mm mm-portal">
       <div className="modal-back" onMouseDown={(e) => e.target === e.currentTarget && onClose()}>
         <div
-          className={`modal${wide ? " wide" : ""}`}
+          className={`modal${wide ? " wide" : ""}${xl ? " xl" : ""}`}
           role="dialog"
           aria-modal="true"
           aria-labelledby={titleId}

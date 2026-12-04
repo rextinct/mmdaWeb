@@ -6,6 +6,7 @@ import VisionMission from "../components/VisionMission";
 import FrontlineOffices from "../components/FrontlineOffices";
 import ServiceAreas from "../components/ServiceAreas";
 import ProjectsShowcase from "../components/ProjectsShowcase";
+import CouncilAgencies from "../components/CouncilAgencies";
 import OrgDocuments from "../components/OrgDocuments";
 import CtaBand from "../components/CtaBand";
 import Button from "../components/Button";
@@ -28,6 +29,7 @@ export default function About() {
       <FrontlineOffices />
       <ServiceAreas />
       <ProjectsShowcase />
+      <CouncilAgencies />
       <OrgDocuments />
       <CtaBand
         title="Looking for a service rather than agency information?"

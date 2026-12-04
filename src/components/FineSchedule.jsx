@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { ListFilter, SearchX, X } from "lucide-react";
-import { FINES } from "../utils/servicesContent";
+
+const FINES = [];
 
 export default function FineSchedule() {
   const [query, setQuery] = useState("");
@@ -57,7 +58,7 @@ export default function FineSchedule() {
               <div role="cell" className="pen">{f.pen}</div>
             </div>
           ))}
-          {!rows.length && (
+          {query && !rows.length && (
             <div className="empty" role="row">
               <SearchX size={20} />
               <b>No violations match “{query}”</b>

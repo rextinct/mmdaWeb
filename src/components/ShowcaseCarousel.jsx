@@ -1,22 +1,17 @@
 import { useState } from "react";
+import FallbackImg from "./FallbackImg";
 import { ChevronLeft, ChevronRight, ArrowUpRight, Image as ImageIcon } from "lucide-react";
 
-const EXTS = ["jpg", "png", "webp", "jpeg"];
-const BASE = import.meta.env.BASE_URL;
 const CLAMP_AT = 420; // characters; longer text starts collapsed with "Read more"
 
-/* Tries image.jpg, then .png, .webp, .jpeg. Shows a placeholder naming the expected file if none exist. */
+/* Photo for the card; FallbackImg tries .jpg, .png, .webp, .jpeg and falls back to the placeholder. */
 function ShowcaseImage({ src, alt, caption }) {
-  const [ext, setExt] = useState(0);
-  const found = ext < EXTS.length;
   return (
     <figure className="sc-img">
-      {found ? (
-        <img key={ext} src={`${BASE}${src}.${EXTS[ext]}`} alt={alt} onError={() => setExt((e) => e + 1)} />
-      ) : (
+      <FallbackImg src={src} alt={alt}>
         <div className="sc-ph"><ImageIcon size={28} /><span>{src}.jpg</span></div>
-      )}
-      {caption && found && <figcaption>{caption}</figcaption>}
+      </FallbackImg>
+      {caption && <figcaption>{caption}</figcaption>}
     </figure>
   );
 }
