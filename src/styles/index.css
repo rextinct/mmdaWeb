@@ -138,9 +138,9 @@
 .mm .tbl-filter{width:270px;height:30px;background:#fff;border:1px solid #cbd5e1;border-radius:8px;display:flex;align-items:center;gap:8px;padding:0 10px;color:#94a3b8;font-size:11.5px;flex:none}
 .mm .tbl-filter input{border:0;outline:0;background:none;font:inherit;width:100%;color:#0f172a}
 .mm .tbl{background:#fff;border:1px solid #e2e8f0;border-radius:8px;overflow:hidden;box-shadow:0 1px 2px rgba(15,23,42,.04)}
-.mm .tr{display:grid;grid-template-columns:110px 1fr 139px 192px 62px;align-items:center;padding:0 10px;border-top:1px solid #eef2f6}
+.mm .tr{display:grid;grid-template-columns:110px 1fr 139px 192px;align-items:center;padding:0 10px;border-top:1px solid #eef2f6}
 .mm .tr.th{background:#f1f5f9;border-top:0;height:48px;font-size:11px;font-weight:600;color:#475569;letter-spacing:.03em;line-height:1.25}
-.mm .tr.th>div:last-child,.mm .tr .act{text-align:right}
+.mm .tr.th>div:last-child{text-align:left}
 .mm .tr:not(.th){min-height:60px;padding-top:8px;padding-bottom:8px}
 .mm .code{font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#0f172a}
 .mm .code.red,.mm .fine.red{color:#dc2626}

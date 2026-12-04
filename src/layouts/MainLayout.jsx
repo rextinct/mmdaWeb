@@ -12,13 +12,12 @@ import { ToastProvider } from "../context/ToastContext";
    `fontScale` is driven by the A- / A / A+ buttons in the top bar and applied to the whole portal. */
 export default function MainLayout() {
   const [fontScale, setFontScale] = useState(1);
-  const [lang, setLang] = useState("EN");
 
   return (
     <ToastProvider>
       <div className="mm" style={fontScale === 1 ? undefined : { zoom: fontScale }}>
         <ScrollToTop />
-        <TopBar fontScale={fontScale} onFontScale={setFontScale} lang={lang} onLang={setLang} />
+        <TopBar fontScale={fontScale} onFontScale={setFontScale} />
         <Header />
         <Navbar />
         <Outlet />

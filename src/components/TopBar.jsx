@@ -9,7 +9,7 @@ const SCALES = [
   { label: "A+", value: 1.1, name: "Increase text size" },
 ];
 
-export default function TopBar({ fontScale = 1, onFontScale = () => {}, lang = "EN", onLang = () => {} }) {
+export default function TopBar({ fontScale = 1, onFontScale = () => {} }) {
   const [now, setNow] = useState(() => formatPht());
   const dial = useDial136();
 
@@ -41,10 +41,6 @@ export default function TopBar({ fontScale = 1, onFontScale = () => {}, lang = "
             {s.label}
           </button>
         ))}
-        <span className="sep" />
-        <button className={lang === "EN" ? "lang-on" : ""} aria-pressed={lang === "EN"} onClick={() => onLang("EN")}>EN</button>
-        <span style={{ color: "#475569" }}>|</span>
-        <button className={lang === "FIL" ? "lang-on" : ""} aria-pressed={lang === "FIL"} onClick={() => onLang("FIL")}>FIL</button>
       </div>
     </div>
   );

@@ -1,11 +1,9 @@
 import { useMemo, useState } from "react";
-import { ListFilter, ChevronRight, SearchX, X } from "lucide-react";
-import PaymentModal from "./PaymentModal";
+import { ListFilter, SearchX, X } from "lucide-react";
 import { FINES } from "../utils/servicesContent";
 
 export default function FineSchedule() {
   const [query, setQuery] = useState("");
-  const [paying, setPaying] = useState(null);
 
   // Every typed word must appear in the code, title, description, or penalty (case-insensitive).
   const rows = useMemo(() => {
@@ -50,7 +48,6 @@ export default function FineSchedule() {
             <div role="columnheader">VIOLATION DESCRIPTION &amp; LEGAL BASIS</div>
             <div role="columnheader">FINE (1ST OFFENSE)</div>
             <div role="columnheader">SUBSEQUENT PENALTY</div>
-            <div role="columnheader">ACTION</div>
           </div>
           {rows.map((f) => (
             <div className="tr" role="row" key={f.code}>
@@ -58,11 +55,6 @@ export default function FineSchedule() {
               <div role="cell" className="vd"><b>{f.t}</b><span>{f.d}</span></div>
               <div role="cell" className={`fine ${f.red ? "red" : ""}`}>{f.fine}</div>
               <div role="cell" className="pen">{f.pen}</div>
-              <div role="cell" className="act">
-                <button className="act" aria-label={`Pay now: ${f.t}`} onClick={() => setPaying(f)}>
-                  <span>Pay<br />Now</span><ChevronRight size={11} />
-                </button>
-              </div>
             </div>
           ))}
           {!rows.length && (
@@ -78,12 +70,6 @@ export default function FineSchedule() {
           {query ? `Showing ${rows.length} of ${FINES.length} violations` : `${FINES.length} violations listed`}
         </p>
       </div>
-
-      <PaymentModal
-        open={!!paying}
-        onClose={() => setPaying(null)}
-        payment={paying && { code: paying.code, title: paying.t, amount: paying.amount, amountMax: paying.amountMax }}
-      />
     </section>
   );
 }
