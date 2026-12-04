@@ -2,8 +2,11 @@ import SectionHeading from "./SectionHeading";
 import DocItem from "./DocItem";
 import NoteCard from "./NoteCard";
 import { ORG_ROWS, ORG_DOCS } from "../utils/aboutContent";
+import usePreviewDownload from "../hooks/usePreviewDownload";
 
 export default function OrgDocuments() {
+  const { status, download } = usePreviewDownload();
+
   return (
     <section className="pg alt" id="organization">
       <div className="cw">
@@ -23,7 +26,15 @@ export default function OrgDocuments() {
             ))}
           </NoteCard>
           <div className="list flush" id="documents">
-            {ORG_DOCS.map((d) => <DocItem key={d.title} {...d} boxed={false} />)}
+            {ORG_DOCS.map((d) => (
+              <DocItem
+                key={d.title}
+                {...d}
+                boxed={false}
+                onOpen={() => download(d)}
+                state={status[d.title]}
+              />
+            ))}
           </div>
         </div>
       </div>
