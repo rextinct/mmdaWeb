@@ -17,7 +17,7 @@ export const FEATURE = {
   meta: ["Feature", "Dec. 2026"],
   title: "MMDA Strengthens Traffic Management Initiatives Across Metro Manila",
   text: "The Metropolitan Manila Development Authority continues to strengthen traffic management operations across Metro Manila through improved road monitoring, coordinated traffic enforcement, and public awareness initiatives.",
-  cta: { label: "Preview example article", to: "/news" },
+  cta: { label: "Preview example article", to: "https://pco.gov.ph/other_releases/mmda-lays-down-metro-manila-traffic-intervention-measures-amid-worst-traffic-in-the-world-tag/" },
 };
 
 export const ARTICLES = [
