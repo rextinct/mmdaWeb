@@ -19,21 +19,24 @@ export const HERO = {
 export const ROLE_OPTIONS = ["All role categories", "Administrative support", "Technical services", "Operations support"];
 
 const EYEBROW = "Example category • Not a vacancy";
-const LINK = { label: "Preview role information", to: "/careers" };
+const LINK_LABEL = "Preview role information";
 
 export const ROLE_CATEGORIES = [
   {
-    icon: Briefcase, eyebrow: EYEBROW, link: LINK,
+    icon: Briefcase, eyebrow: EYEBROW, linkLabel: LINK_LABEL,
+    keywords: "admin clerk records office secretary documents encoder",
     title: "Administrative support",
     text: "Sample listing area for approved administrative roles. Position title, eligibility, office, and closing date will come from an official notice.",
   },
   {
-    icon: Wrench, eyebrow: EYEBROW, link: LINK,
+    icon: Wrench, eyebrow: EYEBROW, linkLabel: LINK_LABEL,
+    keywords: "engineer technician maintenance it systems drafting inspector",
     title: "Technical services",
     text: "Sample listing area for approved technical roles. Qualifications and documentary requirements are intentionally not specified in this draft.",
   },
   {
-    icon: Users, eyebrow: EYEBROW, link: LINK,
+    icon: Users, eyebrow: EYEBROW, linkLabel: LINK_LABEL,
+    keywords: "traffic enforcer field dispatcher aide sanitation crew",
     title: "Operations support",
     text: "Sample listing area for approved operations roles. Employment terms, assignments, and application instructions require agency approval.",
   },
@@ -46,10 +49,14 @@ export const APPLICATION_STEPS = [
   { num: "04", title: "Keep your confirmation", text: "Retain a copy of your submission and follow only verified recruitment communications." },
 ];
 
+const DL_DIR = "/downloads/careers/";
 export const APPLICANT_DOCS = [
-  { icon: FileText, title: "Application document checklist", desc: "Draft guide • For HR review" },
-  { icon: FileText, title: "Application form reference", desc: "Approved form and source to be added" },
-  { icon: FileText, title: "Recruitment privacy information", desc: "Approved privacy notice to be added" },
+  { icon: FileText, title: "Application document checklist", desc: "Draft guide • For HR review",
+    file: `${DL_DIR}application-document-checklist.pdf`, fileName: "MMDA-Application-Document-Checklist.pdf" },
+  { icon: FileText, title: "Application form reference", desc: "Approved form and source to be added",
+    file: `${DL_DIR}application-form.pdf`, fileName: "MMDA-Application-Form.pdf" },
+  { icon: FileText, title: "Recruitment privacy information", desc: "Approved privacy notice to be added",
+    file: `${DL_DIR}recruitment-privacy-notice.pdf`, fileName: "MMDA-Recruitment-Privacy-Notice.pdf" },
 ];
 
 const TBD = "Answer to be added after HR review.";

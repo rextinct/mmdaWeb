@@ -1,9 +1,15 @@
+import { useMemo } from "react";
 import SectionHeading from "./SectionHeading";
 import InfoCard from "./InfoCard";
 import Pagination from "./Pagination";
-import { ARTICLES } from "../utils/newsContent";
+import { searchArticles, TAB_TO_CATEGORY } from "../utils/newsData";
 
-export default function NewsroomUpdates() {
+export default function NewsroomUpdates({ tab = "All updates", query = "" }) {
+  const { items, pagination } = useMemo(
+    () => searchArticles({ category: TAB_TO_CATEGORY[tab] ?? "all", q: query }),
+    [tab, query]
+  );
+
   return (
     <section className="pg" id="updates">
       <div className="cw">
@@ -12,10 +18,16 @@ export default function NewsroomUpdates() {
           title="Updates & announcements"
           sub="Illustrative article cards show category, title, summary, and publication metadata without making live news claims."
         />
-        <div className="grid3 mt">
-          {ARTICLES.map((a) => <InfoCard key={a.title} {...a} />)}
-        </div>
-        <Pagination summary="Showing 3 example articles • No live feed connected" />
+        {items.length === 0 ? (
+          <p className="body mt">No articles match your search.</p>
+        ) : (
+          <div className="grid3 mt">
+            {items.map((a) => <InfoCard key={a.slug} {...a} />)}
+          </div>
+        )}
+        <Pagination
+          summary={`Showing ${items.length} of ${pagination.total} example articles • No live feed connected`}
+        />
       </div>
     </section>
   );
